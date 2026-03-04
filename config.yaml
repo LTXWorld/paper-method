@@ -1,0 +1,24 @@
+# Thesis-Pilot Configuration
+# ============================================================
+# 使用前请修改以下配置项：
+#   1. user_name: 改为你的名字
+#   2. communication_language: 沟通语言（Chinese / English）
+#   3. document_output_language: 论文语言（Chinese / English）
+#   4. default_thesis_type: engineering（工程型）/ theoretical（理论型）
+# ============================================================
+
+# 用户设置
+user_name: YourName
+communication_language: Chinese
+document_output_language: Chinese
+
+# 输出路径（无需修改，相对于项目根目录）
+output_folder: "{project-root}/output"
+thesis_output_folder: "{project-root}/output/thesis-artifacts"
+thesis_state_folder: "{project-root}/output/thesis-state"
+
+# 论文默认类型：engineering（工程型）/ theoretical（理论型）
+default_thesis_type: engineering
+
+# 输出格式（当前仅支持 Markdown）
+primary_output_format: md
